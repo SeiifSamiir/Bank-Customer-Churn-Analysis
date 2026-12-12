@@ -196,6 +196,6 @@ By rate, the riskiest group is inactive German customers aged 50-59. By volume, 
 **Seif Mohamed Samir** · Data Analyst · Cairo, Egypt
 
 [![GitHub](https://img.shields.io/badge/GitHub-SeiifSamiir-181717?style=flat-square&logo=github)](https://github.com/SeiifSamiir)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-seif--samir-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/seif-samir)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Seif%20Samir-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seif-samir-4925b3249/)
 
 <div align="center">⭐ If you found this project useful, give it a star.</div>
